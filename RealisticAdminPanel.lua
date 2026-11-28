@@ -1,5 +1,5 @@
 -- Realistic Admin Panel v1.1 — Android Compatible
--- LocalScript — place inside StarterPlayerScripts
+-- INSPIRED BY infinite yield 
 
 local Players          = game:GetService("Players")
 local RunService       = game:GetService("RunService")
